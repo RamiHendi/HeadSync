@@ -109,4 +109,4 @@ To encode your local keystore to Base64 on Windows PowerShell:
 ## License & Author
 
 Released under the [MIT License](LICENSE).
-Created by **Rami Hendi (ReBeL)** — [Website](https://ramihendi.github.io/HeadSync/) &middot; [Itch.io](https://ramihendi.itch.io/headsync) &middot; [GitHub](https://github.com/RamiHendi/)
+Created by **Rami Hendi** — [Website](https://ramihendi.github.io/HeadSync/) &middot; [Itch.io](https://ramihendi.itch.io/headsync) &middot; [GitHub](https://github.com/RamiHendi/)
