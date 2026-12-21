@@ -59,9 +59,17 @@ jobs:
         if: steps.signing.outputs.signed == 'true'
         env:
           KEYSTORE_B64: ${{ secrets.SIGNING_KEYSTORE_BASE64 }}
+          STORE_PASS: ${{ secrets.SIGNING_STORE_PASSWORD }}
         run: |
           mkdir -p keystore
-          echo "$KEYSTORE_B64" | base64 --decode > keystore/headsync-release.jks
+          printf '%s' "$KEYSTORE_B64" \
+            | sed '/^-----/d' \
+            | tr -d '\r\n[:space:]' \
+            | base64 --decode > keystore/headsync-release.jks
+          if ! keytool -list -keystore keystore/headsync-release.jks -storepass "$STORE_PASS" >/dev/null 2>&1; then
+            echo "::error::Decoded keystore is invalid or SIGNING_STORE_PASSWORD does not match. Re-encode keystore/headsync-release.jks to Base64 and update SIGNING_KEYSTORE_BASE64."
+            exit 1
+          fi
 
       - name: Build Release APK
         env:
