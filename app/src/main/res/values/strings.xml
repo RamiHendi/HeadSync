@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">HeadSync</string>
+    <string name="start">▶ START</string>
+    <string name="stop">■ STOP</string>
+    <string name="center">🎯 CENTER</string>
+    <string name="ip_hint">PC IP Address</string>
+    <string name="port_hint">Port (4242)</string>
+    <string name="battery_saver">Eco 15fps</string>
+    <string name="hide_preview">Hide Cam</string>
+    <string name="gpu_delegate">GPU</string>
+    <string name="fast_mode">Fast 30fps</string>
+    <string name="usb_mode">USB</string>
+    <string name="usb_instructions">Enable USB Tethering in Settings, then enter your PC\'s IP (usually 192.168.42.x)</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_tracking">Tracking Active</string>
+    <string name="status_error">Error</string>
+    <string name="packets_sent">Background Tracking Active</string>
+    <string name="fps_display">FPS: %d</string>
+    <string name="network">NETWORK</string>
+    <string name="ip_address">IP Address</string>
+    <string name="port">Port</string>
+    <string name="calibration">CALIBRATION</string>
+    <string name="sensitivity">Sensitivity</string>
+    <string name="deadzone">Deadzone</string>
+    <string name="inv_yaw">Inv Yaw</string>
+    <string name="inv_pitch">Inv Pitch</string>
+    <string name="inv_roll">Inv Roll</string>
+    <string name="modes">MODES</string>
+</resources>
